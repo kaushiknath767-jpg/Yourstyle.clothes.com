@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yourstyleclothes.netlify.app/sitemap.xml
